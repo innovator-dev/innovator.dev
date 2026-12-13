@@ -2,43 +2,47 @@
  * Innovator Dev - Passion for technology
  *
  * @link https://innovator.dev
- * Copyright 2021-2026 Innovator Dev. All rights reserved.
+ * Copyright 2021-2027 Innovator Dev. All rights reserved.
  */
 
 // Company metrics
 .company-metrics {
-
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   gap: 1em;
   justify-content: center;
   height: 100%;
+  padding: 2em 0;
+  margin: 2em auto 0;
 
   & > ul {
     display: flex;
     flex-flow: column nowrap;
-    margin-left: auto;
-    gap: .5em;
-    .grid();
+    gap: 1.5em;
+    .grid(11);
 
     @media (min-width: @mediaQueryMedium) {
-      .grid(11);
+      flex-flow: row nowrap;
+      .grid(10);
+      justify-content: center;
     }
 
     & > li.company-metric-card {
       display: flex;
       flex-direction: row;
       align-items: center;
-      gap: 1.25em;
+      gap: .75em;
       padding: 1em 1.25em;
       border-radius: 14px;
       border: 1px solid rgba(0, 0, 0, .1);
       background: rgba(0, 0, 0, .5);
       box-shadow: 0 2px 18px rgba(0, 0, 0, .1);
       transition: box-shadow .2s;
+      .grid();
 
       @media (min-width: @mediaQueryMedium) {
         padding: 1.25em 1.5em;
+        .grid(3);
       }
 
       &:hover {
@@ -46,7 +50,7 @@
       }
 
       & > .metric-value {
-        font-size: 2.4em;
+        font-size: 2em;
         font-weight: 500;
         line-height: 1;
         white-space: nowrap;
@@ -55,7 +59,7 @@
       }
 
       & > .metric-label {
-        font-size: 1em;
+        font-size: .9em;
         font-weight: 400;
         color: #e1e1e1;
         line-height: 1.3;

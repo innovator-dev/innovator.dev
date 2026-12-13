@@ -1,0 +1,90 @@
+/*
+ * Innovator Dev - Passion for technology
+ *
+ * @link https://innovator.dev
+ * Copyright 2021-2027 Innovator Dev. All rights reserved.
+ */
+
+.section {
+  padding: 4em 0;
+
+  // Container
+  .container {
+
+    // Heading
+    h2 {
+      color: var(--text-color-white);
+      font-weight: 500;
+      font-size: 1.2em;
+      text-transform: uppercase;
+      margin: 3em auto 2em;
+
+      @media (min-width: @mediaQueryMedium) {
+        margin: 3em auto 2em;
+      }
+
+      &:nth-child(1) {
+        margin: 0 auto 2em;
+
+        @media (min-width: @mediaQueryMedium) {
+          margin: 0 0 2em;
+        }
+      }
+    }
+
+    // Journey
+    ol.journey {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      list-style: none;
+      position: relative;
+      margin-top: 10px;
+
+      &:before {
+        content: "";
+        position: absolute;
+        left: 10%;
+        right: 10%;
+        top: 22px;
+        height: 2px;
+        background: linear-gradient(90deg, #3c78a2, #1dbcf0);
+      }
+
+      li {
+        position: relative;
+        text-align: center;
+        padding: 60px 10px 0;
+
+        &.dot[data-dot]:before {
+          position: absolute;
+          content: attr(data-dot);
+          top: 0;
+          left: 110px;
+          width: 46px;
+          height: 46px;
+          border-radius: 50%;
+          background: #12212b;
+          border: 2px solid var(--logo-color);
+          display: grid;
+          place-items: center;
+          font-weight: 500;
+          color: var(--logo-color);
+        }
+
+        h4 {
+          font-size: 1em;
+          margin-bottom: 4px;
+          font-weight: 500;
+          color: var(--text-color-white);
+          text-align: center;
+        }
+
+        p {
+          font-size: 13.5px;
+          color: #cfd8df;
+        }
+      }
+    }
+  }
+}
