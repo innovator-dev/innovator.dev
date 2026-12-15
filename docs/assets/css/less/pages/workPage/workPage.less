@@ -1,0 +1,53 @@
+/*
+ * Innovator Dev - Passion for technology
+ *
+ * @link https://innovator.dev
+ * Copyright 2021-2023 Innovator Dev. All rights reserved.
+ */
+
+.work-page {
+
+  main {
+
+    // Work showcase
+    article.work-showcase {
+
+      h2 {
+        display: block;
+        line-height: 1.3em;
+        margin: 0 auto .6em;
+
+        @media (min-width: @mediaQueryMedium) {
+        }
+
+        .case-study-num {
+          display: block;
+          margin-bottom: .35em;
+          font-size: .45em;
+          letter-spacing: 2px;
+          color: var(--logo-color);
+        }
+      }
+
+      figure {
+        margin: 2em auto 2.5em;
+
+        picture {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          aspect-ratio: 16 / 9;
+          border: 2px dashed rgba(255, 255, 255, .35);
+          border-radius: .35em;
+          background: rgba(255, 255, 255, .05);
+          font-size: .9em;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+          color: rgba(255, 255, 255, .6);
+          text-align: center;
+          padding: 1em;
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
  * Innovator Dev - Passion for technology
  *
  * @link https://innovator.dev
- * Copyright 2021-2026 Innovator Dev. All rights reserved.
+ * Copyright 2021-2027 Innovator Dev. All rights reserved.
  */
 
 // Product work
@@ -10,6 +10,7 @@
   .grid();
   color: var(--text-color-white);
   margin: 0 auto;
+  padding: 0 0 3em;
 
   @media (min-width: @mediaQueryMedium) {
 
@@ -30,7 +31,35 @@
   .product-story {
     h2 {
       display: inline-block;
-      margin: 1em auto .5em;
+      font-weight: 500;
+      font-size: 1.2em;
+      text-transform: uppercase;
+      margin: 1em auto 1em;
+
+      @media (min-width: @mediaQueryMedium) {
+        margin: 1em auto 1em;
+      }
+
+      &[data-id] {
+        margin: 1.75em auto 1em;
+
+        @media (min-width: @mediaQueryMedium) {
+          margin: 1.75em auto 1em;
+        }
+
+        &:before {
+          position: absolute;
+          content: attr(data-id);
+          top: -20px;
+          left: 0;
+
+          display: block;
+          font-size: .65em;
+          letter-spacing: 2px;
+          font-weight: 300;
+          color: #3c78a2;
+        }
+      }
 
       @media (min-width: @mediaQueryMedium) {
         display: inline-block;
@@ -44,6 +73,7 @@
     }
 
     p {
+      font-size: 1.05em;
       margin: 0 auto 1.25em;
 
       &:last-child {
@@ -68,28 +98,45 @@
 
 // Product customer feedback
 .product-customer-feedback {
-  margin: 3em auto -3em;
+  margin: 3em auto 0;
   background-color: var(--customers-section-background-color);
   color: var(--text-color);
-  padding: 2.5em 0;
+  padding: 3em 0;
 
-  // Container
-  .container {
+  // Quote
+  .quote {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 28px;
+    align-items: start;
+    max-width: 920px;
 
-    // Heading
-    h2 {
-      color: var(--text-color);
-
-      &:before {
-        border-bottom: 4px solid var(--customers-section-heading-border-color);
-        z-index: 0;
-      }
+    // Blockquote
+    blockquote {
+      font-size: 1.2em;
+      line-height: 1.55;
+      font-weight: 300;
+      padding: 0;
+      margin: 0;
     }
 
-    // Paragraph
-    p {
-      font-style: italic;
-      font-size: 1.1em;
+    .mark {
+      font-size: 96px;
+      line-height: .8;
+      color: var(--logo-color);
+      font-weight: 600;
+    }
+
+    cite {
+      display: block;
+      margin-top: 1em;
+      font-style: normal;
+      font-size: .85em;
+      color: #a9b8c4;
+
+      &:before {
+        content: '— ';
+      }
     }
   }
 }

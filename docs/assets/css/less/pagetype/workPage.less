@@ -1,0 +1,323 @@
+/*
+ * Innovator Dev - Passion for technology
+ *
+ * @link https://innovator.dev
+ * Copyright 2021-2023 Innovator Dev. All rights reserved.
+ */
+
+// Work page type (case study, single column "blog post" layout)
+// Usage: <article class="case-study"> ... </article>
+@caseStudyMeasure: 44em;
+@caseStudyWide: 100%;
+
+.case-study {
+  .grid();
+  color: var(--text-color-white);
+  margin: 0 auto;
+
+  // Reading column: all direct children are constrained, media can opt out with .wide
+  & > * {
+    max-width: @caseStudyMeasure;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  & > .wide,
+  & > .case-study-hero {
+    max-width: @caseStudyWide;
+  }
+
+  // Hero
+  .case-study-hero {
+    margin-bottom: 2.5em;
+
+    .case-study-lead {
+      max-width: @caseStudyMeasure;
+      margin: 0 auto 1.5em;
+      font-size: 1.15em;
+      font-weight: 300;
+      line-height: 1.6em;
+
+      @media (min-width: @mediaQueryMedium) {
+        font-size: 1.35em;
+      }
+    }
+
+    h1 {
+      max-width: @caseStudyMeasure;
+      font-size: 2.1em;
+      margin-bottom: .4em;
+
+      @media (min-width: @mediaQueryMedium) {
+        font-size: 3em;
+        line-height: 1.15em;
+      }
+    }
+
+    .case-study-label {
+      max-width: @caseStudyMeasure;
+      margin: 0 auto .75em;
+      font-size: .8em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--logo-color);
+    }
+
+    .case-study-title-block {
+      padding-top: 1.5em;
+    }
+
+    .case-study-cover {
+      margin-top: 2em;
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: .35em;
+      }
+    }
+  }
+
+  // Facts strip
+  .case-study-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25em 2em;
+    margin-top: 0;
+    margin-bottom: 2.5em;
+    padding: 1.25em 0;
+    border-top: 1px solid rgba(255, 255, 255, .2);
+    border-bottom: 1px solid rgba(255, 255, 255, .2);
+
+    & > div {
+      flex: 1 1 8em;
+    }
+
+    dt {
+      font-size: .75em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--logo-color);
+    }
+
+    dd {
+      margin: .25em 0 0;
+      line-height: 1.4em;
+    }
+  }
+
+  // Sections
+  .case-study-section {
+    margin-bottom: 3.5em;
+
+    // Section heading with number
+    h2 {
+      display: block;
+      font-size: 1.6em;
+      line-height: 1.3em;
+      margin: 0 auto .6em;
+
+      @media (min-width: @mediaQueryMedium) {
+        font-size: 2em;
+      }
+
+      .case-study-num {
+        display: block;
+        margin-bottom: .35em;
+        font-size: .45em;
+        letter-spacing: 2px;
+        color: var(--logo-color);
+      }
+    }
+
+    h3 {
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      font-size: 1em;
+      margin: 2.25em auto .75em;
+    }
+
+    p {
+      margin: 0 auto 1.4em;
+      font-size: 1.05em;
+      line-height: 1.8em;
+
+      @media (min-width: @mediaQueryMedium) {
+        font-size: 1.125em;
+      }
+    }
+
+    ul {
+      margin: .5em 0 1.5em 1.25em;
+      list-style: disc;
+
+      li {
+        line-height: 1.8em;
+        margin-bottom: .5em;
+
+        &::marker {
+          color: var(--logo-color);
+        }
+      }
+    }
+  }
+
+  // Figure (image, chart, video, with caption)
+  .case-study-figure {
+    margin-top: 2em;
+    margin-bottom: 2.5em;
+
+    img,
+    video,
+    iframe,
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: .35em;
+    }
+
+    figcaption {
+      margin-top: .75em;
+      font-size: .85em;
+      line-height: 1.5em;
+      color: rgba(255, 255, 255, .7);
+    }
+
+    // Placeholder box used while content is being prepared
+    .case-study-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 9;
+      border: 2px dashed rgba(255, 255, 255, .35);
+      border-radius: .35em;
+      background: rgba(255, 255, 255, .05);
+      font-size: .9em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .6);
+      text-align: center;
+      padding: 1em;
+    }
+  }
+
+  // Media gallery
+  .case-study-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+
+    @media (min-width: @mediaQueryMedium) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .case-study-placeholder {
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  // Key figures
+  .case-study-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+    margin-top: 2em;
+    margin-bottom: 2.5em;
+
+    @media (min-width: @mediaQueryMedium) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    & > div {
+      padding: 1.25em 1em;
+      border-left: 3px solid var(--logo-color);
+      background: rgba(255, 255, 255, .06);
+    }
+
+    strong {
+      display: block;
+      font-size: 2em;
+      font-weight: 500;
+      line-height: 1.1em;
+    }
+
+    span {
+      display: block;
+      margin-top: .4em;
+      font-size: .85em;
+      line-height: 1.4em;
+      color: rgba(255, 255, 255, .75);
+    }
+  }
+
+  // Pull quote
+  .case-study-quote {
+    margin-top: 2.5em;
+    margin-bottom: 3em;
+    padding: .25em 0 .25em 1.25em;
+    border-left: 4px solid var(--logo-color);
+    display: block;
+    border-radius: 0;
+    background: none;
+
+    p {
+      margin: 0 0 .75em;
+      font-size: 1.35em;
+      font-style: italic;
+      font-weight: 300;
+      line-height: 1.55em;
+    }
+
+    cite {
+      font-size: .85em;
+      font-style: normal;
+      color: rgba(255, 255, 255, .7);
+    }
+  }
+
+  // Callout
+  .case-study-callout {
+    margin-top: 2em;
+    margin-bottom: 2.5em;
+    padding: 1.25em 1.5em;
+    border-radius: .35em;
+    background: rgba(29, 188, 240, .12);
+    border: 1px solid rgba(29, 188, 240, .4);
+
+    strong {
+      display: block;
+      margin-bottom: .35em;
+      font-size: .8em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--logo-color);
+    }
+
+    p {
+      margin: 0;
+      font-size: 1em;
+      line-height: 1.7em;
+    }
+  }
+
+  // Closing call to action
+  .case-study-cta {
+    margin-top: 1em;
+    margin-bottom: 1em;
+    padding: 2em 1.5em;
+    text-align: center;
+    border-radius: .35em;
+    background: rgba(255, 255, 255, .08);
+
+    h2 {
+      font-size: 1.5em;
+      margin-bottom: .5em;
+    }
+
+    p {
+      margin: 0 auto 1.25em;
+    }
+  }
+}

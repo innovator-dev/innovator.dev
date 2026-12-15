@@ -35,7 +35,6 @@
     // Journey
     ol.journey {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
       gap: 0;
       list-style: none;
       position: relative;
@@ -44,40 +43,79 @@
       &:before {
         content: "";
         position: absolute;
-        left: 10%;
-        right: 10%;
-        top: 22px;
-        height: 2px;
+        left: 17px;
+        right: 0;
+        width: 2px;
+        height: 100%;
         background: linear-gradient(90deg, #3c78a2, #1dbcf0);
+      }
+
+      @media (min-width: @mediaQueryMedium) {
+        grid-template-columns: repeat(5, 1fr);
+
+        &:before {
+          content: "";
+          position: absolute;
+          left: 10%;
+          right: 10%;
+          top: 22px;
+          width: auto;
+          height: 2px;
+          background: linear-gradient(90deg, #3c78a2, #1dbcf0);
+        }
       }
 
       li {
         position: relative;
-        text-align: center;
-        padding: 60px 10px 0;
+        padding: 0 10px 30px 60px;
 
         &.dot[data-dot]:before {
           position: absolute;
           content: attr(data-dot);
-          top: 0;
-          left: 110px;
-          width: 46px;
-          height: 46px;
+          top: -5px;
+          left: 0;
+          width: 36px;
+          height: 36px;
           border-radius: 50%;
           background: #12212b;
-          border: 2px solid var(--logo-color);
+          border: 1px solid var(--logo-color);
           display: grid;
           place-items: center;
           font-weight: 500;
           color: var(--logo-color);
         }
 
-        h4 {
+        @media (min-width: @mediaQueryMedium) {
+          padding: 60px 10px 0;
+          text-align: center;
+
+          &.dot[data-dot]:before {
+            position: absolute;
+            content: attr(data-dot);
+            top: 0;
+            left: 110px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: #12212b;
+            border: 2px solid var(--logo-color);
+            display: grid;
+            place-items: center;
+            font-weight: 500;
+            color: var(--logo-color);
+          }
+        }
+
+        h3 {
           font-size: 1em;
           margin-bottom: 4px;
           font-weight: 500;
           color: var(--text-color-white);
-          text-align: center;
+          text-align: left;
+
+          @media (min-width: @mediaQueryMedium) {
+            text-align: center;
+          }
         }
 
         p {

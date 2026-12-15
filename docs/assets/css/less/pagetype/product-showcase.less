@@ -2,7 +2,7 @@
  * Innovator Dev - Passion for technology
  *
  * @link https://innovator.dev
- * Copyright 2021-2026 Innovator Dev. All rights reserved.
+ * Copyright 2021-2027 Innovator Dev. All rights reserved.
  */
 
 // Product showcase
@@ -23,8 +23,7 @@
 
       // Paragraphs
       p {
-        font-size: 1.1em;
-        margin: 0 auto 1.25em;
+        font-size: 1.05em;
 
         &:last-child {
           margin: 0 auto;
@@ -59,8 +58,6 @@
   &.recent-work {
     background-color: var(--customers-section-background-color);
     color: var(--text-color);
-    padding: 2em 0;
-    margin: 3em auto 0;
 
     // Container
     .container {
@@ -68,10 +65,19 @@
       // Heading
       h2 {
         color: var(--text-color);
+        font-weight: 500;
+        font-size: 1.2em;
+        text-transform: uppercase;
+        text-align: center;
 
         &:before {
           border-bottom: 4px solid var(--customers-section-heading-border-color);
           z-index: 0;
+        }
+
+        @media (min-width: @mediaQueryMedium) {
+          text-align: left;
+          margin: 0 0 1.75em;
         }
       }
     }
@@ -82,8 +88,8 @@
 
     // Summary
     & > p.summary {
-      margin: 0 0 1.75em 0;
-      font-size: 1.1em;
+      margin: 0 0 2em;
+      font-size: 1.05em;
 
       @media (min-width: @mediaQueryMedium) {
         .grid(10);
@@ -92,34 +98,26 @@
 
     // Lists
     & > ul {
-      display: flex;
-      flex-flow: column nowrap;
-      align-items: center;
-      margin: 0 auto;
 
       @media (min-width: @mediaQueryMedium) {
-        flex-flow: row wrap;
-        justify-content: space-between;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2em;
       }
 
-      &.grid-3 {
-        & > li {
-          &.box {
+      //&.grid-3 {
+      //  & > li {
+      //    &.box {
+      //
+      //      @media (min-width: @mediaQueryExtraLarge) {
+      //        width: 32%;
+      //        height: 380px;
+      //      }
+      //    }
+      //  }
 
-            @media (min-width: @mediaQueryExtraLarge) {
-              width: 32%;
-              height: 380px;
-            }
-          }
-        }
-      }
 
       & > li {
-        margin: 0 0 1.5em;
-
-        @media (min-width: @mediaQueryLarge) {
-          margin: 0 2em 2em 0;
-        }
 
         // Box
         &.box {
@@ -127,14 +125,19 @@
           flex-flow: column nowrap;
           align-items: flex-start;
 
-          border-radius: .35em;
+          border-radius: 6px;
           background-color: var(--light);
-          box-shadow: 0 0 .15em rgba(0, 0, 0, .15);
+          border-top: 4px solid var(--logo-color);
+          box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
 
-          padding: 1.25em;
-          .grid();
+          padding: 1.5em;
+          margin: 2em auto;
 
           @media (min-width: @mediaQueryMedium) {
+            margin: 0 2em;
+          }
+
+          /*@media (min-width: @mediaQueryMedium) {
             width: 48%;
             height: 480px;
             margin: 1.5em 0;
@@ -148,11 +151,11 @@
           @media (min-width: @mediaQueryExtraLarge) {
             width: 42%;
             height: 380px;
-          }
+          }*/
 
           &.box-sm {
 
-            @media (min-width: @mediaQueryMedium) {
+            /*@media (min-width: @mediaQueryMedium) {
               width: 48%;
               height: 300px;
               margin: 1.5em 0;
@@ -166,7 +169,7 @@
             @media (min-width: @mediaQueryExtraLarge) {
               width: 42%;
               height: 225px;
-            }
+            }*/
           }
 
           // Box heading

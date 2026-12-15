@@ -2,7 +2,7 @@
  * Innovator Dev - Passion for technology
  *
  * @link https://innovator.dev
- * Copyright 2021-2026 Innovator Dev. All rights reserved.
+ * Copyright 2021-2027 Innovator Dev. All rights reserved.
  */
 
 // Page story
@@ -15,7 +15,7 @@
   }
 
   @media (min-width: @mediaQueryMedium) {
-    width: 49%;
+    .grid(7);
     margin: 0;
   }
 
@@ -26,6 +26,14 @@
 
     @media (min-width: @mediaQueryMedium) {
       display: inline-block;
+    }
+  }
+
+  p {
+    margin: 1.25em auto 0;
+
+    &:nth-of-type(1) {
+      margin: 0 auto;
     }
   }
 }
