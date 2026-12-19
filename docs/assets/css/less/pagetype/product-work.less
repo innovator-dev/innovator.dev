@@ -10,7 +10,6 @@
   .grid();
   color: var(--text-color-white);
   margin: 0 auto;
-  padding: 0 0 3em;
 
   @media (min-width: @mediaQueryMedium) {
 
@@ -49,9 +48,9 @@
       margin: .5em auto 2em;
       padding: 0;
       list-style: none;
-      border: 1px solid rgba(255, 255, 255, .15);
+      border: 1px dashed rgba(255, 255, 255, .15);
       border-radius: .5em;
-      background: rgba(255, 255, 255, .05);
+      background: rgba(255, 255, 255, .03);
 
       li {
         flex: 1;
@@ -60,7 +59,7 @@
         text-align: center;
 
         & + li {
-          border-top: 1px solid rgba(255, 255, 255, .15);
+          border-top: 1px dashed rgba(255, 255, 255, .15);
         }
 
         strong {
@@ -84,7 +83,7 @@
 
         li + li {
           border-top: 0;
-          border-left: 1px solid rgba(255, 255, 255, .15);
+          border-left: 1px dashed rgba(255, 255, 255, .15);
         }
       }
     }
@@ -98,13 +97,14 @@
       font-size: 1.2em;
       text-transform: uppercase;
       margin: 1em auto 1em;
+      text-align: left;
 
       @media (min-width: @mediaQueryMedium) {
         margin: 1em auto 1em;
       }
 
       &[data-id] {
-        margin: 1.75em auto .5em;
+        margin: 2em auto .5em;
 
         @media (min-width: @mediaQueryMedium) {
           margin: 1.75em auto 1em;
@@ -131,7 +131,7 @@
 
     h3 {
       text-transform: uppercase;
-      font-size: 1em;
+      font-size: .96em;
       margin: 2em auto .75em;
     }
 
@@ -155,12 +155,115 @@
         }
       }
     }
+
+    // Journey
+    section.release-plan-placeholder {
+      display: flex;
+      flex-direction: column;
+      margin: .5em auto 2em;
+      padding: 1.5em;
+      list-style: none;
+      border: 1px dashed rgba(255, 255, 255, .15);
+      border-radius: .5em;
+      background: rgba(255, 255, 255, .03);
+    }
+
+    ol.release-plan {
+      display: grid;
+      gap: 0;
+      list-style: none;
+      position: relative;
+      margin: 1em 0;
+
+      &:before {
+        content: "";
+        position: absolute;
+        left: 18px;
+        right: 0;
+        width: 2px;
+        height: 100%;
+        background: linear-gradient(90deg, #3c78a2, #1dbcf0);
+      }
+
+      @media (min-width: @mediaQueryMedium) {
+        grid-template-columns: repeat(2, 1fr);
+
+        &:before {
+          content: "";
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 22px;
+          width: auto;
+          height: 2px;
+          background: linear-gradient(90deg, #3c78a2, #1dbcf0);
+        }
+      }
+
+      li {
+        position: relative;
+        padding: 0 10px 30px 60px;
+
+        &.dot[data-dot]:before {
+          position: absolute;
+          content: attr(data-dot);
+          top: 0;
+          left: 0;
+          width: 36px;
+          height: 36px;
+          border-radius: 50%;
+          background: #12212b;
+          border: 1px solid var(--logo-color);
+          display: grid;
+          place-items: center;
+          font-weight: 500;
+          color: var(--logo-color);
+        }
+
+        @media (min-width: @mediaQueryMedium) {
+          padding: 30px 10px 0;
+
+          &.dot[data-dot]:before {
+            position: absolute;
+            content: attr(data-dot);
+            top: 0;
+            left: 10px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: #12212b;
+            border: 2px solid var(--logo-color);
+            display: grid;
+            place-items: center;
+            font-weight: 500;
+            color: var(--logo-color);
+          }
+        }
+
+        & > h3 {
+          font-size: 1em;
+          margin: .5em auto;
+          font-weight: 500;
+          color: var(--text-color-white);
+          text-align: left;
+
+          @media (min-width: @mediaQueryMedium) {
+            margin: 2.5em auto .25em;
+          }
+        }
+
+        p {
+          font-size: .9em;
+          color: #cfd8df;
+        }
+      }
+    }
   }
 }
 
 // Product customer feedback
 .product-customer-feedback {
-  margin: 0 auto;
+  margin: 0 auto -3em;
   background-color: var(--customers-section-background-color);
   color: var(--text-color);
   padding: 3em 0;
