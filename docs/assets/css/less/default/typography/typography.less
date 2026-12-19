@@ -19,6 +19,7 @@
 // Custom scrollBar
 ::-webkit-scrollbar {
   width: 5px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
@@ -190,4 +191,60 @@ hr {
 abbr[title] {
   text-decoration: none;
   border-bottom: 1px dotted var(--button-primary-background-color);
+}
+
+// Tables
+.table-responsive {
+  overflow-x: auto;
+  margin: 1em 0 1.5em;
+  border: 1px solid rgba(18, 33, 43, .1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .05);
+  box-shadow: 0 2px 12px rgba(18, 33, 43, .06);
+
+  table {
+    min-width: 600px;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .93em;
+  line-height: 1.5;
+  text-align: left;
+
+  th, td {
+    padding: .85em 1em;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: var(--logo-color-tertiary);
+    border-bottom: 3px solid var(--logo-color);
+    color: var(--text-color-white);
+    font-weight: 500;
+  }
+
+  td {
+    border-top: 1px solid rgba(18, 33, 43, .08);
+  }
+
+  td:first-child {
+    color: var(--text-color-white);
+    font-weight: 400;
+  }
+
+  tbody tr {
+    transition: background-color .15s ease;
+
+    &:nth-child(even) {
+      background: rgba(60, 120, 162, .04);
+    }
+
+    &:hover {
+      background: rgba(29, 188, 240, .08);
+    }
+  }
 }

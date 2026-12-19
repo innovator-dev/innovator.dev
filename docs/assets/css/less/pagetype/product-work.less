@@ -25,6 +25,69 @@
         .grid();
       }
     }
+
+    &.cover-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 9;
+      border: 2px dashed rgba(255, 255, 255, .35);
+      border-radius: .35em;
+      background: rgba(255, 255, 255, .05);
+      font-size: .9em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .6);
+      text-align: center;
+      padding: 1em;
+    }
+
+    // Impact metrics
+    ul.impact-metrics {
+      display: flex;
+      flex-direction: column;
+      margin: .5em auto 2em;
+      padding: 0;
+      list-style: none;
+      border: 1px solid rgba(255, 255, 255, .15);
+      border-radius: .5em;
+      background: rgba(255, 255, 255, .05);
+
+      li {
+        flex: 1;
+        padding: 1.25em 1.5em;
+        line-height: 1.5;
+        text-align: center;
+
+        & + li {
+          border-top: 1px solid rgba(255, 255, 255, .15);
+        }
+
+        strong {
+          display: block;
+          font-size: 1.25em;
+          font-weight: 500;
+          line-height: 1.2;
+          color: var(--logo-color);
+        }
+
+        span {
+          display: block;
+          margin-top: .35em;
+          font-size: .9em;
+          font-weight: 300;
+        }
+      }
+
+      @media (min-width: @mediaQuerySmall) {
+        flex-direction: row;
+
+        li + li {
+          border-top: 0;
+          border-left: 1px solid rgba(255, 255, 255, .15);
+        }
+      }
+    }
   }
 
   // Product story
@@ -41,7 +104,7 @@
       }
 
       &[data-id] {
-        margin: 1.75em auto 1em;
+        margin: 1.75em auto .5em;
 
         @media (min-width: @mediaQueryMedium) {
           margin: 1.75em auto 1em;
@@ -54,7 +117,7 @@
           left: 0;
 
           display: block;
-          font-size: .65em;
+          font-size: .7em;
           letter-spacing: 2px;
           font-weight: 300;
           color: #3c78a2;
@@ -73,7 +136,6 @@
     }
 
     p {
-      font-size: 1.05em;
       margin: 0 auto 1.25em;
 
       &:last-child {
@@ -98,7 +160,7 @@
 
 // Product customer feedback
 .product-customer-feedback {
-  margin: 3em auto 0;
+  margin: 0 auto;
   background-color: var(--customers-section-background-color);
   color: var(--text-color);
   padding: 3em 0;

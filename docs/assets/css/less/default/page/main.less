@@ -11,6 +11,7 @@ main {
   color: var(--text-color-white);
   .grid();
   margin: 0 auto;
+  padding: 0 0 3em;
 
   // Level 1 heading
   h1 {
@@ -59,9 +60,9 @@ main {
   h2 {
     position: relative;
     display: table;
-    font-size: 1.3em;
-    margin: 0 auto 1em;
-    // text-transform: uppercase;
+    font-size: 1.2em;
+    margin: 1.5em auto .5em;
+    letter-spacing: -0.01em;
 
     @media (min-width: @mediaQueryMedium) {
       display: block;
@@ -94,19 +95,13 @@ main {
   // Paragraphs
   p {
     // margin: 0 auto 1.25em;
-    line-height: 1.7em;
   }
 
   // Lists
-  & > ul {
+  ul {
     list-style: disc;
 
-    @media (min-width: @mediaQueryMedium) {
-      margin: 0 1.5em;
-    }
-
     li {
-      color: var(--text-color-white);
       line-height: 1.75em;
 
       &::marker {
@@ -126,7 +121,7 @@ main {
     display: table;
     // background-color: var(--dropdown-background-color);
     padding: 1em;
-    margin: 1em auto;
+    margin: .5em auto;
     border-radius: .35em;
 
     @media (min-width: @mediaQueryMedium) {
@@ -134,6 +129,7 @@ main {
     }
 
     & > ul {
+      list-style: none;
 
       & > li {
         text-align: center;
@@ -149,4 +145,21 @@ main {
       }
     }
   }
+
+  // Address
+  address {
+    margin: 2em auto 0;
+    border: 1px dashed rgba(255, 255, 255, .1);
+    border-radius: .35em;
+    background: rgba(255, 255, 255, .03);
+    padding: 1.5em;
+    font-size: .88em;
+    text-transform: none;
+    font-style: normal;
+
+    ul {
+      list-style: none;
+    }
+  }
+
 }
