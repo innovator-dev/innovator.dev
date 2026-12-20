@@ -87,6 +87,28 @@
         }
       }
     }
+
+    // Highlight
+    .product-highlight {
+      display: inline-block;
+      font-size: 1.4em;
+      line-height: 1;
+      text-align: right;
+      width: fit-content;
+      margin-inline: auto;
+      margin: 1.5em .35em 1em;
+      padding: 0 1em;
+
+      span {
+        background: #12212b;
+        color: #fff;
+        line-height: 1.45;
+        padding: .4em;
+        box-decoration-break: clone;
+        -webkit-box-decoration-break: clone;
+        border-radius: .25em;
+      }
+    }
   }
 
   // Product story
@@ -96,7 +118,7 @@
       font-weight: 500;
       font-size: 1.2em;
       text-transform: uppercase;
-      margin: 1em auto 1em;
+      margin: 1em auto;
       text-align: left;
 
       @media (min-width: @mediaQueryMedium) {
@@ -118,7 +140,7 @@
 
           display: block;
           font-size: .7em;
-          letter-spacing: 2px;
+          letter-spacing: 1px;
           font-weight: 300;
           color: #3c78a2;
         }
