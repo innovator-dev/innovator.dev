@@ -30,12 +30,43 @@
     }
   }
 
+  // Heading (3)
+  h3 {
+    font-size: 1.16em;
+    margin: 1em auto .5em;
+  }
+
   ul {
     list-style: disc;
     margin: .5em 1.5em 1em;
   }
 
+  ol {
+    list-style: decimal;
+    margin: .5em 1.5em 1em;
+  }
+
   p {
     margin: 0 auto .75em;
+  }
+
+  aside {
+    &.insight-note {
+      margin: 1em auto 0;
+      opacity: .65;
+
+      // Short mdash-like rule above the text
+      &::before {
+        content: "";
+        display: block;
+        width: 2em;
+        margin: 3em 0 .5em;
+        border-top: 1px solid rgba(255, 255, 255, .35);
+      }
+
+      p {
+        margin: 0;
+      }
+    }
   }
 }
