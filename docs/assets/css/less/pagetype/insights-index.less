@@ -1,0 +1,87 @@
+/*
+ * Innovator Dev - Passion for technology
+ *
+ * @link https://innovator.dev
+ * Copyright 2021-2027 Innovator Dev. All rights reserved.
+ */
+
+// Insights index
+.insights-index {
+
+  p.welcome {
+    .grid();
+
+    &::after {
+      content: "";
+      display: block;
+      width: 3em;
+      margin: 1em 0 2em;
+      border-bottom: 1px solid rgba(255, 255, 255, .35);
+    }
+
+    @media (min-width: @mediaQueryMedium) {
+      .grid(9);
+    }
+  }
+
+  // Articles, one after the other
+  ol.insights-list {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+
+    @media (min-width: @mediaQueryMedium) {
+      display: inline-block;
+      .grid(7);
+    }
+
+    // Smaller cards for older articles
+    &.previous-insights {
+      @media (min-width: @mediaQueryMedium) {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2em;
+      }
+
+      & > li {
+        font-size: .86em;
+        margin: 0 0 2em;
+
+        @media (min-width: @mediaQueryMedium) {
+          margin: 0;
+        }
+      }
+    }
+
+    & > li {
+      background: rgba(255, 255, 255, .025);
+      border-radius: 6px;
+      padding: 1.5em;
+      margin: 2em auto;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+      border-top: 4px solid var(--text-color-highlight);
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      h2 {
+        margin: 0 auto;
+
+        & > a {
+          color: var(--text-color-white);
+        }
+      }
+
+      p {
+        font-size: .92em;
+      }
+
+      small {
+        display: block;
+        margin: .25em 0 1em;
+        opacity: .5;
+      }
+    }
+  }
+}
