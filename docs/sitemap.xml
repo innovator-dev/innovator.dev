@@ -116,13 +116,19 @@
     <url>
         <loc>https://innovator.dev/insights/</loc>
         <changefreq>monthly</changefreq>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-22</lastmod>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://innovator.dev/insights/how-to-get-ai-to-follow-your-business-standards/</loc>
         <changefreq>monthly</changefreq>
         <lastmod>2026-12-21</lastmod>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://innovator.dev/insights/build-trust-with-a-customer-focused-experience/</loc>
+        <changefreq>monthly</changefreq>
+        <lastmod>2026-12-22</lastmod>
         <priority>0.5</priority>
     </url>
 </urlset>
