@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" name="viewport"/><link href="https://s3.innovator.dev" rel="preconnect"/><link href="https://s3.innovator.dev/app.icon/196.png" rel="icon" sizes="196x196" type="image/png"/><link href="https://s3.innovator.dev/app.icon/196.png" rel="apple-touch-icon"/><link href="https://innovator.dev/favicon.ico" rel="icon" sizes="48x48"/>
+  <link href="https://innovator.dev/work/ai-news-aggregation-platform/" rel="canonical"/>
+  <title>AI news aggregation platform - Build with Innovator Dev</title>
+  <meta content="An AI-powered news aggregation platform that groups reports of the same story, writes neutral summaries and files stories by topic. Built in about two months." name="description"/>
+  <meta content="index,follow" name="robots"/>
+  <meta content="Innovator Dev" property="og:site_name"/><meta content="en_US" property="og:locale"/><meta content="website" property="og:type"/><meta content="https://innovator.dev/work/ai-news-aggregation-platform/" property="og:url"/><meta content="AI news aggregation platform" property="og:title"/><meta content="An AI-powered news aggregation platform that groups reports of the same story, writes neutral summaries and files stories by topic. Built in about two months." property="og:description"/>
+  <meta content="https://s3.innovator.dev/app.cover/innovator-dev-cover.jpg" property="og:image"/><meta content="Innovator Dev" property="og:image:alt"/><meta content="image/jpeg" property="og:image:type"/><meta content="1920" property="og:image:width"/><meta content="1080" property="og:image:height"/>
+  <link as="style" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="preload"/><link as="style" href="https://innovator.dev/assets/css/app.css" rel="preload"/><link as="script" href="https://innovator.dev/assets/js/app.min.js" rel="preload"/><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://innovator.dev/assets/css/app.css"/>
+</head>
+<body class="page work-page"><div class="overlay">
+  <header><div class="container">
+    <button class="btn btn-clear btn-menu" aria-label="menu" name="menu">&#9776;</button><a href="https://innovator.dev/" title="Innovator Dev" class="logo na"><img src="https://s3.innovator.dev/app.logo/3/logo-md.png" alt="Innovator Dev"/></a>
+    <nav class="slide-menu"><button class="btn btn-clear btn-slide-close" name="close" aria-label="close">&#10005;</button><ul>
+      <li><a href="https://innovator.dev/solutions/" class="btn btn-sm btn-header-nav" title="Solutions for businesses, NGOs and cities">Solutions</a></li>
+      <li><a href="https://innovator.dev/work/" class="btn btn-sm btn-header-nav dialog-action btn-active" title="Our work" data-ref=".innovator-dev-work" data-attr="isDropdown,linkTo">Our work <span data-icon="&#xf107;" class="ic-ml-10"></span></a></li>
+      <li><a href="https://innovator.dev/insights/" class="btn btn-sm btn-header-nav" title="Innovator Dev Insights">Insights</a></li>
+      <li><a href="https://innovator.dev/contact-us/" class="btn btn-sm btn-header-nav" title="Contact Innovator Dev">Contact us</a></li>
+    </ul></nav>
+    <div class="hide innovator-dev-work"><ul>
+      <li><a href="https://innovator.dev/products/" class="btn btn-sm btn-header-nav" title="Products">Products</a></li>
+      <li><a href="https://innovator.dev/work/" class="btn btn-sm btn-header-nav" title="Solutions built for our customers">Customers</a></li>
+    </ul></div>
+  </div></header>
+  <main>
+    <section class="product-work">
+      <div class="container">
+        <section class="cols cols-7-5">
+          <div class="product-story">
+            <h1>AI-powered news aggregation platform</h1>
+            <h2 data-id="01">Customer challenge</h2>
+            <p>The same event gets reported by many publications, each with its own headline, timing and angle. A reader who wants the full picture has to visit them one by one, and a busy news feed fills up with repeats. With the full picture in one place, the reader can easily identify fake news.</p>
+            <p>Our customer wanted one platform that gathers news from many sources for Romanian-language readers, with a longer-term ambition to identify tone and flag what may be fake news. The hard part comes first: <strong>recognising that differently worded reports describe the same event</strong>, without merging stories that only look alike.</p>
+            <h2 data-id="02">What we built</h2>
+            <p>A public <strong>news aggregation platform</strong> that collects articles from publication feeds, groups reports of the same story and files new stories by topic. Each story page lists its sources side by side, earliest first, with every publication's original headline, time and link.</p>
+            <p>Behind the page, a scheduled job checks each active publication when it is due. For every new entry, it fetches the article and extracts the text. A report of an event the platform already knows joins that story as another source. A new event gets its own story, with a topic, headline and summary.</p>
+            <p>Readers start from the latest stories, then narrow down by topic or search. A story page gives them a short summary first and the original reports one click away.</p>
+            <p>The side-by-side view of sources is also the foundation for spotting fake news. Verification is planned as a later stage; today the platform does not judge tone or truth.</p>
+            <h3>Feature highlights</h3>
+            <ul>
+              <li><strong>See the whole story at once:</strong> matching reports are grouped on one page, so readers can compare each publication's headline and timing without hunting across sites.</li>
+              <li><strong>Follow how the story spread:</strong> sources are listed earliest first, each with its publication time and a link to the original.</li>
+              <li><strong>Get the gist in seconds:</strong> a short, original headline and summary in Romanian introduce each story before the reader opens any source.</li>
+              <li><strong>Go straight to what matters:</strong> AI files stories by topic, and search finds past coverage by headline or summary, on desktop and mobile.</li>
+              <li><strong>Grow coverage without new code:</strong> administrators add RSS, Atom or JSON feeds, choose how often each is checked, from every 15 minutes to once a day, and filter what comes in.</li>
+            </ul>
+            <h2 data-id="03">How AI powers the platform</h2>
+            <p>AI takes on the editorial sorting that would otherwise be manual work. It recognises when differently worded reports cover the same event, then gives each new story a topic, a headline and a short summary.</p>
+            <ul>
+              <li><strong>Less repetition for readers:</strong> reports of the same event come together as one story instead of crowding the news feed.</li>
+              <li><strong>Careful by design:</strong> reports are merged only when the AI is highly confident, because showing two similar stories is better than hiding a different one.</li>
+              <li><strong>Summaries with clear rules:</strong> the AI is instructed to stay neutral, stick to the facts in the original article and write in its own words.</li>
+              <li><strong>Freedom to change AI models:</strong> the platform is not tied to a single model and can use lower-cost options.</li>
+            </ul>
+            <h2 data-id="04">Built in about two months</h2>
+            <p>Work started in September 2026, and by November, about two months later, the platform had taken shape. Today it is live.</p>
+            <p>The core of the product came together in the first half of November: reading publication feeds, connecting the AI and recognising reports of the same story. Around that core sit the everyday tools: topic pages and search for readers, and source management for administrators.</p>
+            <h2 data-id="05">Have a content-heavy idea that needs AI?</h2>
+            <p>Whether you are a founder, a publisher or an organisation sorting through more content than people can read, tell us where the content comes from and what you need out of it. We'll show you where AI can help and what a first version could look like.</p>
+            <nav class="nav-buttons">
+              <a href="https://innovator.dev/contact-us/" title="Contact Innovator Dev" class="btn btn-icon btn-primary-bordered">Request details <span data-icon="&#xf27b;"></span></a>
+            </nav>
+          </div>
+          <div class="product-cover">
+            <picture><source srcset="https://s3.innovator.dev/products/ai-news-aggregation-platform/ai-news-aggregation-platform.webp" type="image/webp"/><img src="https://s3.innovator.dev/products/ai-news-aggregation-platform/ai-news-aggregation-platform.png" alt="Story page of the news aggregation platform, listing three sources that reported the same event"/></picture>
+            <p class="product-highlight"><span>AI brings every report of a story together, so readers can compare sources and see the full picture</span></p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><section class="cols cols-2">
+    <div class="get-in-touch"><ul><li><strong>Get in touch:</strong><span><span data-icon="&#xf232;" class="ic-mr-5"></span> <a href="https://wa.me/40750433878" target="_blank" title="Let's connect on Whatsapp" class="na white" rel="nofollow external noopener">+40750433878</a></span><span><span data-icon="&#xe804;" class="ic-mr-5"></span> <a href="mailto:hello@innovator.dev" title="Drop us an email" class="na white">hello@innovator.dev</a></span></li><li><strong>Follow us:</strong><nav class="nav-buttons nav-no-margin nav-keep-width"><a href="https://www.linkedin.com/company/innovator-dev/" target="_blank" title="Connect on LinkedIn" rel="nofollow external noopener" class="btn btn-sm btn-linkedin"><span data-icon="&#xf0e1;"></span></a> <a href="https://www.facebook.com/innovator.dev" target="_blank" title="Follow on Facebook" rel="nofollow external noopener" class="btn btn-sm btn-facebook"><span data-icon="&#xf09a;"></span></a></nav></li></ul></div>
+    <div class="passion-for-tech"><p>Passion for technology <span data-icon="&#xe802;" class="ic-ml-5 text-colored" style="--color:#dc3545;"></span></p><p>Copyright &copy; <strong>Innovator Dev</strong>. All rights reserved.</p><ul><li><a href="https://innovator.dev/terms-conditions/" title="Terms and Conditions" class="na white">Terms and Conditions</a></li><li><a href="https://innovator.dev/privacy-policy/" title="Privacy Policy" class="na white">Privacy Policy</a></li></ul></div>
+  </section></div></footer>
+</div>
+<script src="https://innovator.dev/assets/js/app.min.js" defer></script>
+</body>
+</html>
