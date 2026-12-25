@@ -122,7 +122,7 @@
     <url>
         <loc>https://innovator.dev/insights/</loc>
         <changefreq>monthly</changefreq>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <priority>0.5</priority>
     </url>
     <url>
@@ -135,6 +135,12 @@
         <loc>https://innovator.dev/insights/build-trust-with-a-customer-focused-experience/</loc>
         <changefreq>monthly</changefreq>
         <lastmod>2026-12-22</lastmod>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://innovator.dev/insights/build-fast-websites-and-keep-them-fast/</loc>
+        <changefreq>monthly</changefreq>
+        <lastmod>2026-12-25</lastmod>
         <priority>0.5</priority>
     </url>
 </urlset>
