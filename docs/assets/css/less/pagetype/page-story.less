@@ -69,4 +69,41 @@
       }
     }
   }
+
+  figure {
+    .placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 9;
+      border: 1px dashed rgba(255, 255, 255, .35);
+      border-radius: .35em;
+      background: rgba(255, 255, 255, .05);
+      font-size: .9em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .6);
+      text-align: center;
+      padding: .25em;
+      margin: 2em;
+
+      img,
+      video,
+      iframe,
+      svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: .35em;
+      }
+    }
+
+    figcaption {
+      display: block;
+      margin-top: .75em;
+      font-size: .85em;
+      line-height: 1.5em;
+      color: rgba(255, 255, 255, .7);
+    }
+  }
 }
