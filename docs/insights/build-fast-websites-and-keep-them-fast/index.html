@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" name="viewport"/><link href="https://s3.innovator.dev" rel="preconnect"/><link href="https://s3.innovator.dev/app.icon/196.png" rel="icon" sizes="196x196" type="image/png"/><link href="https://s3.innovator.dev/app.icon/196.png" rel="apple-touch-icon"/><link href="https://innovator.dev/favicon.ico" rel="icon" sizes="48x48"/>
+  <link href="https://innovator.dev/insights/build-fast-websites-and-keep-them-fast/" rel="canonical"/>
+  <title>Build fast websites and keep them fast - Innovator Dev Insights</title>
+  <meta content="Practical website performance, accessibility and SEO habits: what to check, what to measure with Lighthouse and where the scores can mislead you." name="description"/>
+  <meta content="index,follow" name="robots"/>
+  <meta content="Innovator Dev" property="og:site_name"/><meta content="en_US" property="og:locale"/><meta content="article" property="og:type"/><meta content="https://innovator.dev/insights/build-fast-websites-and-keep-them-fast/" property="og:url"/><meta content="Build fast websites and keep them fast" property="og:title"/><meta content="Practical website performance, accessibility and SEO habits: what to check, what to measure with Lighthouse and where the scores can mislead you." property="og:description"/>
+  <meta content="https://s3.innovator.dev/app.cover/innovator-dev-cover.jpg" property="og:image"/><meta content="Innovator Dev" property="og:image:alt"/><meta content="image/jpeg" property="og:image:type"/><meta content="1920" property="og:image:width"/><meta content="1080" property="og:image:height"/>
+  <meta content="2026-12-25" property="article:published_time"/><meta content="2026-12-25" property="article:modified_time"/>
+  <link as="style" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="preload"/><link as="style" href="https://innovator.dev/assets/css/app.css" rel="preload"/><link as="script" href="https://innovator.dev/assets/js/app.min.js" rel="preload"/><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://innovator.dev/assets/css/app.css"/>
+</head>
+<body class="page"><div class="overlay">
+  <header><div class="container">
+    <button class="btn btn-clear btn-menu" aria-label="menu" name="menu">&#9776;</button><a href="https://innovator.dev/" title="Innovator Dev" class="logo na"><img src="https://s3.innovator.dev/app.logo/3/logo-md.png" alt="Innovator Dev"/></a>
+    <nav class="slide-menu"><button class="btn btn-clear btn-slide-close" name="close" aria-label="close">&#10005;</button><ul>
+      <li><a href="https://innovator.dev/solutions/" class="btn btn-sm btn-header-nav" title="Solutions for businesses, NGOs and cities">Solutions</a></li>
+      <li><a href="https://innovator.dev/work/" class="btn btn-sm btn-header-nav dialog-action" title="Our work" data-ref=".innovator-dev-work" data-attr="isDropdown,linkTo">Our work <span data-icon="&#xf107;" class="ic-ml-10"></span></a></li>
+      <li><a href="https://innovator.dev/insights/" class="btn btn-sm btn-header-nav btn-active" title="Innovator Dev Insights">Insights</a></li>
+      <li><a href="https://innovator.dev/contact-us/" class="btn btn-sm btn-header-nav" title="Contact Innovator Dev">Contact us</a></li>
+    </ul></nav>
+    <div class="hide innovator-dev-work"><ul>
+      <li><a href="https://innovator.dev/products/" class="btn btn-sm btn-header-nav" title="Products">Products</a></li>
+      <li><a href="https://innovator.dev/work/" class="btn btn-sm btn-header-nav" title="Solutions built for our customers">Customers</a></li>
+    </ul></div>
+  </div></header>
+  <main>
+    <div class="container">
+      <article class="page-story insight">
+        <h1>Build fast websites and keep them fast</h1>
+        <p class="insight-meta"><small>Last updated: <time datetime="2026-12-25">25 December 2026</time></small></p>
+        <p>Not all engagements start with brand-new projects, as some customers already have components built as part of their digital presence, often with plugins and ad hoc changes added over time. Each one solved a problem when it was added. Together, they can make pages slow, harder to use and harder to find in search. They can also introduce security vulnerabilities that put business continuity at risk.</p>
+        <p>That is why the first step of <a href="https://innovator.dev/#how-we-work" title="How Innovator Dev works with customers" class="white">how we work</a> is to <strong>assess</strong>. We audit the existing application to understand its current state and pain points, so we know what to fix or improve first.</p>
+        <p>For example, a customer asked us to help build a platform for their members. They already had a WordPress website presenting the organization's activity. When we started auditing it, we found more than 80 security vulnerabilities in the installed plugins.</p>
+        <p>There is usually no single quick fix. What works is a few good habits. They are easiest to start on day one, but you can also bring them to an older site, one step at a time.</p>
+        <h2>Why it matters</h2>
+        <ul>
+          <li><strong>Performance.</strong> Visitors wait for the page before they can read your offer. On a slow phone or a weak connection, some will leave first.</li>
+          <li><strong>Accessibility.</strong> People browse with a keyboard, a screen reader, zoomed text or in bright sunlight. If they cannot use your page, you have shut them out.</li>
+          <li><strong>SEO.</strong> Search engines need to read and understand a page before they can show it to anyone.</li>
+          <li><strong>Agentic browsing.</strong> AI agents increasingly read and use websites on people's behalf, for example to find information or fill in a form. Clear structure, labelled controls and a layout that does not jump help them do it.</li>
+          <li><strong>Best practices.</strong> Secure connections, current libraries and a clean browser console lower the chance of surprises later.</li>
+        </ul>
+        <h2>How sites slow down</h2>
+        <p>It usually happens one small change at a time. A plugin installed for a single contact form loads its scripts and styles on every page. A new image slider is added, but the old one stays active. The tracking code from last year's campaign keeps loading long after the campaign has ended. No single change looks expensive, so the cost goes unnoticed until the whole site feels heavy.</p>
+        <p>Before adding anything, ask what it costs the visitor, who will maintain it and whether a few lines of your own code would do the same job.</p>
+        <h2>Make it fast</h2>
+        <ul>
+          <li><strong>Images:</strong> serve them at the size they are shown, in a modern format, with width and height set so the page does not jump.</li>
+          <li><strong>JavaScript:</strong> ship less of it, and defer what is not needed to show the page.</li>
+          <li><strong>CSS and fonts:</strong> keep the files that block rendering small, and load only the font weights you use.</li>
+          <li><strong>Delivery:</strong> turn on compression and caching, and use a content delivery network when your visitors are far from your server.</li>
+          <li><strong>Third parties:</strong> review every external script and remove the ones nobody uses.</li>
+        </ul>
+        <h2>Make it usable and findable</h2>
+        <ul>
+          <li>Use the right HTML elements: headings in order, real buttons and links, labels on form fields.</li>
+          <li>Check color contrast, describe meaningful images with alt text and try the page with only a keyboard.</li>
+          <li>Give every page its own title and description, a canonical URL and a place in the sitemap.</li>
+          <li>Add structured data where it describes the content honestly.</li>
+        </ul>
+        <h2>Measure it</h2>
+        <p><a href="https://developer.chrome.com/docs/lighthouse/overview/" target="_blank" rel="noopener external" class="white">Lighthouse</a>, built into Chrome DevTools, checks a page and lists what to improve. The example below comes from a customer website we built from scratch with these practices in mind.</p>
+        <figure>
+          <div>
+            <img src="https://s3.innovator.dev/insights/build-fast-websites-and-keep-them-fast/build-fast-websites-and-keep-them-fast.png" alt="Lighthouse report scoring 100 for Performance, Accessibility, Best Practices and SEO, and passing 2 of 2 Agentic Browsing checks" width="741" height="634" loading="lazy" style="max-width:100%;height:auto;"/>
+          </div>
+        </figure>
+        <h2>What a score does not tell you</h2>
+        <ul>
+          <li>Lighthouse is a lab test of one page under set conditions. Check what real visitors experience with <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener external" class="white">Core Web Vitals</a>, which also measure how quickly the page responds to input.</li>
+          <li>Automated accessibility checks find only some problems. A person still needs to use the page.</li>
+          <li>A perfect SEO score means the technical basics are in place. It does not promise a ranking.</li>
+          <li>The Agentic Browsing checks are still experimental. Passing them does not mean AI tools will find, cite or recommend your site.</li>
+        </ul>
+        <h2>Takeaways</h2>
+        <ul>
+          <li>Treat every plugin, script and quick fix as a cost that needs a reason.</li>
+          <li>On an existing site, measure first, then fix the largest problem and measure again.</li>
+          <li>Check every release, with Lighthouse as the bare minimum. Also try the page on a real phone and with only a keyboard, and follow what real visitors experience.</li>
+        </ul>
+
+        <aside class="insight-note"><p><small><span data-icon="&#xe812;" class="ic-mr-5 text-colored" style="--color:#17a2b8;"></span><strong>Written from experience.</strong> This post shares the author's practical views as general information. Every situation is different, so it isn't legal, security or other professional advice. If you have a specific need or use case you'd like to build, <a href="https://innovator.dev/contact-us/" title="Contact Innovator Dev" class="white">get in touch</a>, and we'll look at it properly; see <a href="https://innovator.dev/#how-we-work" title="How Innovator Dev works with customers" class="white">how we work</a>. Posts show a &ldquo;Last updated&rdquo; date and are updated when things change.</small></p></aside>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><section class="cols cols-2">
+    <div class="get-in-touch"><ul><li><strong>Get in touch:</strong><span><span data-icon="&#xf232;" class="ic-mr-5"></span> <a href="https://wa.me/40750433878" target="_blank" title="Let's connect on Whatsapp" class="na white" rel="nofollow external noopener">+40750433878</a></span><span><span data-icon="&#xe804;" class="ic-mr-5"></span> <a href="mailto:hello@innovator.dev" title="Drop us an email" class="na white">hello@innovator.dev</a></span></li><li><strong>Follow us:</strong><nav class="nav-buttons nav-no-margin nav-keep-width"><a href="https://www.linkedin.com/company/innovator-dev/" target="_blank" title="Connect on LinkedIn" rel="nofollow external noopener" class="btn btn-sm btn-linkedin"><span data-icon="&#xf0e1;"></span></a> <a href="https://www.facebook.com/innovator.dev" target="_blank" title="Follow on Facebook" rel="nofollow external noopener" class="btn btn-sm btn-facebook"><span data-icon="&#xf09a;"></span></a></nav></li></ul></div>
+    <div class="passion-for-tech"><p>Passion for technology <span data-icon="&#xe802;" class="ic-ml-5 text-colored" style="--color:#dc3545;"></span></p><p>Copyright &copy; <strong>Innovator Dev</strong>. All rights reserved.</p><ul><li><a href="https://innovator.dev/terms-conditions/" title="Terms and Conditions" class="na white">Terms and Conditions</a></li><li><a href="https://innovator.dev/privacy-policy/" title="Privacy Policy" class="na white">Privacy Policy</a></li></ul></div>
+  </section></div></footer>
+</div>
+<script src="https://innovator.dev/assets/js/app.min.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Build fast websites and keep them fast","description":"Practical website performance, accessibility and SEO habits: what to check, what to measure with Lighthouse and where the scores can mislead you.","datePublished":"2026-12-25","dateModified":"2026-12-25","mainEntityOfPage":"https://innovator.dev/insights/build-fast-websites-and-keep-them-fast/","author":{"@type":"Person","name":"Eugen"},"publisher":{"@id":"https://innovator.dev/#organization"}}</script>
+</body>
+</html>
