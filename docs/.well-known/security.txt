@@ -1,0 +1,4 @@
+Contact: mailto:security@innovator.dev
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, ro
+Canonical: https://innovator.dev/.well-known/security.txt
